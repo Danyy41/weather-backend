@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Testing files
+.pytest_cache/
+.coverage
+
+# Editor settings
+.vscode/
+
+# Exported data
+weather_records.json
+weather_records.csv
